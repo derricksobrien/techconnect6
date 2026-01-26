@@ -26,14 +26,25 @@ Grounded Answers with Source Citations
 
 ## 📋 Prerequisites
 
-- ✅ **Azure Subscription** with:
-  - Azure OpenAI resource + GPT-4/4o deployment
-  - (OR) Existing Azure OpenAI access
+Before starting, ensure you have:
+
+- ✅ **Azure Subscription** with these resources created:
+  - **Azure OpenAI Service** with a deployed model (GPT-4, GPT-4 Turbo, or GPT-4o)
+  - **Azure AI Search Service** (for indexing documents)
 - ✅ **Local Machine**:
   - Python 3.10+
   - PowerShell 5.1+
   - Azure CLI installed and configured
 - ✅ **Your Documentation**: URLs to any public web documentation
+
+### Required Azure Resources
+
+| Resource | Purpose | Setup |
+|----------|---------|-------|
+| Azure OpenAI | LLM for answering questions | Create service + deploy a model |
+| Azure AI Search | Document indexing & retrieval | Create service + index documents |
+
+**Don't have these yet?** See the [Azure Setup Guide](docs/SETUP_GUIDE.md) for step-by-step instructions.
 
 ---
 

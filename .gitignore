@@ -38,6 +38,9 @@ ENV/
 scraped_data/
 *.json
 
+# Testing (local Azure testing)
+sun/
+
 # IDE
 .vscode/
 .idea/
