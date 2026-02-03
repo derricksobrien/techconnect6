@@ -76,23 +76,68 @@ Confirmation that all lab steps:
 
 ---
 
-## Getting Started
+## Getting Started (Recommended Order)
 
-1. **Review Objectives**: Start with [CUSTOMER_GUIDE.md](CUSTOMER_GUIDE.md)
-2. **Prepare Environment**: Follow [SETUP_CHECKLIST.md](SETUP_CHECKLIST.md)
-3. **Execute Lab**: Navigate to the `../labs/` directory and select a lab
-4. **Reference POCs**: Use `../pocs/` directory for architecture details
-5. **Validate Success**: Check validation reports in `../validation_reports/`
+### First Time? Start Here (5 Minutes)
+1. **Quick Overview**: [CUSTOMER_QUICKSTART.md](CUSTOMER_QUICKSTART.md) - 5-minute introduction
+2. **How to Get Package**: [GITHUB_DELIVERY_GUIDE.md](GITHUB_DELIVERY_GUIDE.md) - Download from GitHub
+3. **Environment Setup**: [SETUP_CHECKLIST.md](SETUP_CHECKLIST.md) - Validate your prerequisites
+
+### Running Your First Lab (2-3 Hours)
+4. **Choose Lab**: Pick one of the 3 labs based on your use case
+5. **Read POC**: Review corresponding POC document in `../pocs/`
+6. **Execute Lab**: Follow step-by-step lab in `../labs/`
+7. **Validate**: Use [IMPLEMENTATION_VALIDATION.md](IMPLEMENTATION_VALIDATION.md)
+
+### Deep Dives & Advanced
+- **Detailed Guide**: [CUSTOMER_GUIDE.md](CUSTOMER_GUIDE.md) - Comprehensive implementation guide
+- **Architecture Details**: [../pocs/](../pocs/) directory
+
+---
+
+## Documentation Map
+
+### 🚀 Getting Started Documents
+| Document | Purpose | Time |
+|----------|---------|------|
+| [CUSTOMER_QUICKSTART.md](CUSTOMER_QUICKSTART.md) | 5-minute quick start | 5 min |
+| [GITHUB_DELIVERY_GUIDE.md](GITHUB_DELIVERY_GUIDE.md) | How to download from GitHub | 5 min |
+| [SETUP_CHECKLIST.md](SETUP_CHECKLIST.md) | Validate environment | 15 min |
+
+### 📚 Implementation Documents
+| Document | Purpose | Time |
+|----------|---------|------|
+| [CUSTOMER_GUIDE.md](CUSTOMER_GUIDE.md) | Detailed implementation guide | 30 min |
+| [../pocs/](../pocs/) | Architecture & design (3 docs) | 10-15 min each |
+| [../labs/](../labs/) | Hands-on implementation (3 labs) | 2-3 hours each |
+
+### ✅ Validation Documents
+| Document | Purpose | Time |
+|----------|---------|------|
+| [IMPLEMENTATION_VALIDATION.md](IMPLEMENTATION_VALIDATION.md) | Post-lab validation | 20 min |
+| [../validation_reports/](../validation_reports/) | Automated validation results | Reference |
+
+### 📋 Reference
+| Document | Purpose |
+|----------|---------|
+| [metadata.json](metadata.json) | Machine-readable manifest |
 
 ---
 
 ## Quick Links
 
-- 📖 [Customer Guide](CUSTOMER_GUIDE.md)
+**For Customers**:
+- ⚡ [Quick Start](CUSTOMER_QUICKSTART.md)
+- 📖 [Implementation Guide](CUSTOMER_GUIDE.md)
 - ✓ [Setup Checklist](SETUP_CHECKLIST.md)
-- 📂 [POC Documents](../pocs/)
-- 🧪 [Labs](../labs/)
-- 📊 [Validation Reports](../validation_reports/)
+
+**For Implementation**:
+- 🧪 [Labs](../labs/) - 3 executable labs
+- 📚 [POCs](../pocs/) - Architecture docs
+- ✅ [Validation Guide](IMPLEMENTATION_VALIDATION.md)
+
+**For Reference**:
+- 📥 [GitHub Download Guide](GITHUB_DELIVERY_GUIDE.md)
 - 📋 [Metadata](metadata.json)
 
 ---
