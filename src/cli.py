@@ -839,9 +839,9 @@ Once you've checked all items above:
             Path to delivery package
         """
         
-        print("\n" + "█"*60)
-        print("█ POC-TO-LAB MVP - FULL PIPELINE EXECUTION")
-        print("█"*60)
+        print("\n" + "="*60)
+        print("=  POC-TO-LAB MVP - FULL PIPELINE EXECUTION")
+        print("="*60)
         
         try:
             # Step 1: Discover knowledge

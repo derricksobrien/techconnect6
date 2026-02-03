@@ -4,7 +4,7 @@
 **Scenario**: Build RAG-Powered Knowledge Assistant  
 **Skill Level**: Intermediate  
 **Estimated Time**: 120 minutes  
-**Generated**: 2026-02-03 09:05:43  
+**Generated**: 2026-02-03 09:10:08  
 
 ---
 
