@@ -105,13 +105,13 @@ function Test-Prerequisites {
     
     # Check if requirements are installed
     Write-Status "Checking Python dependencies..." -Level Info
-    python -c "import aiohttp, beautifulsoup4" 2>&1
-    if ($LASTEXITCODE -ne 0) {
+    try {
+        python -c "import aiohttp, beautifulsoup4" 2>&1 | Out-Null
+        Write-Status "✓ Dependencies already installed" -Level Success
+    }
+    catch {
         Write-Status "Installing dependencies..." -Level Info
         pip install -r requirements.txt
-    }
-    else {
-        Write-Status "✓ Dependencies already installed" -Level Success
     }
 }
 
